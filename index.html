@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biotic resistance in three freshwater studies</title>
+<meta name="description" content="How three freshwater studies interpret, measure and test the biotic resistance hypothesis.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+
+<header>
+  <p class="kicker">EcoAIRE screening task, Ref. 44/2026</p>
+  <h1>Biotic resistance in three freshwater studies</h1>
+  <p class="byline">Muhammad Usman Asgher &middot; December 2026</p>
+  <nav>
+    <a href="#hypothesis">1. Hypothesis</a>
+    <a href="#studies">2. Studies</a>
+    <a href="#compare">3. H-O-C-E comparison</a>
+    <a href="#variables">4. Variables</a>
+    <a href="#differences">5. Measurement or meaning</a>
+    <a href="#proposal">6. A sharper hypothesis</a>
+    <a href="#notes">Notes</a>
+  </nav>
+</header>
+
+<main>
+<section id="hypothesis">
+  <h2>1. The hypothesis</h2>
+  <p>The Hi Knowledge network defines the biotic resistance hypothesis (BR) as follows:</p>
+  <blockquote id="hik-def"></blockquote>
+  <p>The idea goes back to Elton (1958). A community that already holds many species should leave fewer resources and
+    fewer open niches for a newcomer. Put like that it sounds simple, but it leaves two choices open, and every study
+    has to make them: <em>which</em> property of the native community is supposed to resist, and <em>what</em> counts
+    as resisting.</p>
+  <p>The expert spreadsheet that comes with the network records both choices for each study. Across its <span id="n-total"></span>
+    entries, this is how often each measure is used:</p>
+  <div class="two-col">
+    <table class="plain" id="bio-table"><caption>Measure of native biodiversity</caption></table>
+    <table class="plain" id="res-table"><caption>Measure of resistance</caption></table>
+  </div>
+  <p id="fw-sentence"></p>
+</section>
+
+<section id="studies">
+  <h2>2. The three studies</h2>
+  <p>I picked three of the freshwater entries that differ as much as possible while staying comparable. Two are
+    mesocosm experiments on the same invading water flea, <i>Daphnia lumholtzi</i>, by the same group, and they reach
+    opposite verdicts. The third is a field survey of aquatic plants in 103 lakes.</p>
+  <ol class="studies" id="study-list"></ol>
+</section>
+
+<section id="compare">
+  <h2>3. Hypothesis, operationalisation, context, evidence</h2>
+  <p>Each cell summarises one study on one dimension. Click a cell to see where in the paper it comes from.
+    <span class="show-only">Show: <a href="#" data-dim="all" class="on">all</a> &middot; <a href="#" data-dim="H">H</a>
+    &middot; <a href="#" data-dim="O">O</a> &middot; <a href="#" data-dim="C">C</a> &middot; <a href="#" data-dim="E">E</a></span></p>
+  <div class="table-wrap"><table class="grid" id="matrix"></table></div>
+  <div id="detail" class="detail" aria-live="polite"></div>
+</section>
+
+<section id="variables">
+  <h2>4. From the idea to the variables</h2>
+  <p>The same hypothesis turns into quite different variables. Hover over a row to follow one study.</p>
+  <figure>
+    <div id="flow"></div>
+    <figcaption>Figure 1. What each study treats as native biodiversity and as resistance, and how its result bears
+      on BR. Green: supports. Red: contradicts.</figcaption>
+  </figure>
+  <div class="table-wrap"><table class="grid" id="var-table"></table></div>
+</section>
+
+<section id="differences">
+  <h2>5. Differences in measurement, differences in meaning</h2>
+  <p>Some disagreements come from <span class="lab m">measurement</span>: different yardsticks for the same idea.
+    Others come from <span class="lab s">meaning</span>: the studies are in effect testing different versions of the
+    hypothesis.
+    <span class="show-only">Show: <a href="#" data-kind="all" class="on">all</a> &middot; <a href="#" data-kind="meaning">meaning</a>
+    &middot; <a href="#" data-kind="measurement">measurement</a></span></p>
+  <ol id="diff-list" class="diffs"></ol>
+  <h3>What I take from the three together</h3>
+  <p>The studies do not simply disagree about whether biotic resistance exists. Once the differences in measurement
+    are set aside, each points to a different source of resistance: which species dominates (Lennon et al.), whether a
+    native community is there at all (Dzialowski et al.), and how dense it is (Capers et al.). Resistance through
+    species number itself, the version in the definition above, is the one that none of them clearly supports.</p>
+</section>
+
+<section id="proposal">
+  <h2>6. A sharper version of the hypothesis</h2>
+  <p>Section 5 left me with a question: if species number is not what keeps invaders out, what is? To answer it I
+    went beyond the three papers and read 33 related studies in full, most of them from the reference lists of the
+    three papers or from later work citing them. What follows is my own synthesis. It borrows a lot, and I say where.</p>
+
+  <blockquote><p><strong>Matched resistance.</strong> A freshwater community resists a particular invader to the extent
+    that, at the moment the invader arrives, (a) resident species are drawing down the specific resource that invader
+    needs, and (b) resident consumers can eat it, given its defences. Native richness helps only partly, and mostly
+    through these two routes. Resistance is therefore not a fixed property of a lake: it rises and falls with the
+    season and with disturbance.</p></blockquote>
+
+  <p>The parts are not new. Resource pre-emption and &ldquo;windows of opportunity&rdquo; come from Davis et al.
+    (2000); the point that the identity and dominance of residents matter more than their number comes from Crawley
+    et al. (1999) and Smith et al. (2004); and the finding that consumers resist invaders more strongly than competitors
+    do in freshwater comes from Alofs &amp; Jackson (2014). What I add is the combination: resistance is measured against
+    <em>this</em> invader's limiting resource and <em>this</em> invader's defences rather than against community totals,
+    and competition and predation are treated as one quantity that changes through time.</p>
+
+  <p>Two things I first believed did not survive the reading. Standing biomass is a poor proxy for resistance: when
+    a nutrient pulse outran uptake, more resident biomass went with <em>more</em> invasion (Davis &amp; Pelsor 2001;
+    Jiang &amp; Morin 2004). And richness does not vanish once density is accounted for; in several studies it kept a
+    smaller effect of its own (Naeem et al. 2000; Michelan et al. 2013; Fan et al. 2024).</p>
+
+  <h3>Five predictions and where the evidence stands</h3>
+  <div class="table-wrap">
+  <table class="grid preds">
+    <thead><tr><th></th><th>Prediction</th><th>For</th><th>Against or qualifying</th><th>My verdict</th></tr></thead>
+    <tbody>
+      <tr><th>H1</th><td>How strongly residents draw down the invader's own limiting resource predicts establishment better than richness or total biomass.</td>
+        <td>Shurin 2000 (thinning residents gave 3.8&times; more exotic species and 16.4&times; more exotic biomass); Dzialowski et al. 2007; Dukes 2002; Petruzzella et al. 2018</td>
+        <td>Davis &amp; Pelsor 2001; Jiang &amp; Morin 2004; Michelan et al. 2013; Wittmann et al. 2013</td>
+        <td>Partly supported; needs resource-specific measures</td></tr>
+      <tr><th>H2</th><td>Richness works partly through H1 and H5, so its effect shrinks once those are measured.</td>
+        <td>Crawley et al. 1999; Dukes 2002; Petruzzella et al. 2020; Lennon et al. 2003</td>
+        <td>Naeem et al. 2000; Hector et al. 2001; Michelan et al. 2013; Fan et al. 2024</td>
+        <td>Partial mediation, not full</td></tr>
+      <tr><th>H3</th><td>Establishment clusters in seasonal windows when pre-emption or predation is low.</td>
+        <td><i>D. lumholtzi</i> peaks in late summer as native zooplankton decline (Dzialowski et al. 2007, and the surveys it cites)</td>
+        <td>Warming alone could explain the timing (Fey &amp; Cottingham 2012)</td>
+        <td>Observed, never tested experimentally</td></tr>
+      <tr><th>H4</th><td>Nutrient pulses and disturbance raise invasion only when they weaken the residents' hold more than the invader's.</td>
+        <td>Davis et al. 2000; Davis &amp; Pelsor 2001; Capers et al. 2007</td>
+        <td>Dukes 2002; Smith et al. 2004; Bart et al. 2014 (disturbance or stress <em>raised</em> resistance)</td>
+        <td>Holds only in this conditional form</td></tr>
+      <tr><th>H5</th><td>Consumers add resistance when the invader's defences do not match them.</td>
+        <td>Alofs &amp; Jackson 2014; Wittmann et al. 2013 (fish reduced invasion); Dzialowski et al. 2007 (a backswimmer the invader is too big for had no effect)</td>
+        <td>Few direct freshwater tests</td>
+        <td>Plausible, thinly tested</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>How it reads the three studies</h3>
+  <ul>
+    <li><strong>Lennon et al. 2003.</strong> Enrichment let one cladoceran, <i>Chydorus sphaericus</i>, take over. A
+      single resident with a firm hold on the shared food resisted better than a diverse community (H1, H2).</li>
+    <li><strong>Dzialowski et al. 2007.</strong> Removing the native community removed pre-emption, and the invader
+      established. Adding a predator it is defended against changed nothing (H1, H5).</li>
+    <li><strong>Capers et al. 2007.</strong> Plant richness did nothing, but dense stands kept out three of the eight
+      invaders. Frequently disturbed lake margins rarely fill up (H1, H4).</li>
+  </ul>
+  <p>Seen this way, the three verdicts in section 2 stop contradicting each other. Each study measured a different
+    stand-in for the same thing: how much of what the invader needs is already taken.</p>
+
+  <h3>A test that would settle it</h3>
+  <p>Outdoor mesocosms with <i>D. lumholtzi</i> and native zooplankton, crossing three factors: native richness (low or
+    high, at equal total biomass), grazing pressure on the invader's algal food (adding or removing the dominant
+    grazer), and planktivorous fish (present or absent). The invader is introduced once in early summer and once in late
+    summer, and leftover algal food and fish diets are measured alongside establishment. If matched resistance is right,
+    establishment follows leftover food, fish and timing, not richness. If the classic hypothesis is right, richness
+    still matters with everything else held equal. In field data, before-and-after designs are needed, because a
+    negative native&ndash;invader relationship can also arise when invaders push natives out after arriving
+    (Muthukrishnan et al. 2018).</p>
+
+  <p class="caveat">This is a proposal for discussion, not a tested result. Eleven papers I would have liked to read
+    in full were not accessible to me and are used only through their abstracts; they are listed in the README.</p>
+
+  <h3>Further sources used in this section</h3>
+  <ol class="refs">
+    <li>Alofs, K. M. &amp; Jackson, D. A. (2014). Meta-analysis suggests biotic resistance in freshwater environments is driven by consumption rather than competition. Ecology 95: 3259&ndash;3270.</li>
+    <li>Bart, D., Davenport, T. &amp; Carpenter, Q. J. (2014). Stress and land-use legacies alter the relationship between invasive- and native-plant richness. J. Veg. Sci. <a href="https://doi.org/10.1111/jvs.12220">doi:10.1111/jvs.12220</a></li>
+    <li>Crawley, M. J. et al. (1999). Invasion-resistance in experimental grassland communities: species richness or species identity? Ecol. Lett. <a href="https://doi.org/10.1046/j.1461-0248.1999.00056.x">doi:10.1046/j.1461-0248.1999.00056.x</a></li>
+    <li>Davis, M. A., Grime, J. P. &amp; Thompson, K. (2000). Fluctuating resources in plant communities: a general theory of invasibility. J. Ecol. 88: 528&ndash;534.</li>
+    <li>Davis, M. A. &amp; Pelsor, M. (2001). Experimental support for a resource-based mechanistic model of invasibility. Ecol. Lett. <a href="https://doi.org/10.1046/j.1461-0248.2001.00246.x">doi:10.1046/j.1461-0248.2001.00246.x</a></li>
+    <li>Dukes, J. S. (2002). Species composition and diversity affect grassland susceptibility and response to invasion. Ecol. Appl. <a href="https://doi.org/10.1890/1051-0761(2002)012[0602:SCADAG]2.0.CO;2">doi:10.1890/1051-0761(2002)012[0602:SCADAG]2.0.CO;2</a></li>
+    <li>Fan, S., Lv, T., Yu, H. et al. (2024). Interplay between native plant performance and environment shapes resistance to aquatic plant invasion. J. Ecol. <a href="https://doi.org/10.1111/1365-2745.14439">doi:10.1111/1365-2745.14439</a></li>
+    <li>Fey, S. B. &amp; Cottingham, K. L. (2012). Thermal sensitivity predicts the establishment success of nonnative species in a mesocosm warming experiment. Ecology. <a href="https://doi.org/10.1890/12-0609.1">doi:10.1890/12-0609.1</a></li>
+    <li>Hector, A. et al. (2001). Community diversity and invasion resistance: an experimental test in a grassland ecosystem and a review of comparable studies. Ecol. Res. <a href="https://doi.org/10.1046/j.1440-1703.2001.00443.x">doi:10.1046/j.1440-1703.2001.00443.x</a></li>
+    <li>Jiang, L. &amp; Morin, P. J. (2004). Productivity gradients cause positive diversity&ndash;invasibility relationships in microbial communities. Ecol. Lett. <a href="https://doi.org/10.1111/j.1461-0248.2004.00660.x">doi:10.1111/j.1461-0248.2004.00660.x</a></li>
+    <li>Michelan, T. S., Thomaz, S. M., Bini, L. M. et al. (2013). Native macrophyte density and richness affect the invasiveness of a tropical Poaceae species. PLoS ONE. <a href="https://doi.org/10.1371/journal.pone.0060004">doi:10.1371/journal.pone.0060004</a></li>
+    <li>Muthukrishnan, R., Hansel-Welch, N. &amp; Larkin, D. J. (2018). Environmental filtering and competitive exclusion drive biodiversity-invasibility relationships in shallow lake plant communities. J. Ecol. <a href="https://doi.org/10.1111/1365-2745.12963">doi:10.1111/1365-2745.12963</a></li>
+    <li>Naeem, S. et al. (2000). Plant diversity increases resistance to invasion in the absence of covarying extrinsic factors. Oikos. <a href="https://doi.org/10.1034/j.1600-0706.2000.910108.x">doi:10.1034/j.1600-0706.2000.910108.x</a></li>
+    <li>Petruzzella, A. et al. (2018). Mechanisms of invasion resistance of aquatic plant communities. Front. Plant Sci. <a href="https://doi.org/10.3389/fpls.2018.00134">doi:10.3389/fpls.2018.00134</a></li>
+    <li>Petruzzella, A. et al. (2020). Species identity and diversity effects on invasion resistance of tropical freshwater plant communities. Sci. Rep. <a href="https://doi.org/10.1038/s41598-020-62660-1">doi:10.1038/s41598-020-62660-1</a></li>
+    <li>Shurin, J. B. (2000). Dispersal limitation, invasion resistance, and the structure of pond zooplankton communities. Ecology 81: 3074&ndash;3086. <a href="https://doi.org/10.1890/0012-9658(2000)081[3074:DLIRAT]2.0.CO;2">doi:10.1890/0012-9658(2000)081[3074:DLIRAT]2.0.CO;2</a></li>
+    <li>Smith, M. D. et al. (2004). Dominance not richness determines invasibility of tallgrass prairie. Oikos. <a href="https://doi.org/10.1111/j.0030-1299.2004.13057.x">doi:10.1111/j.0030-1299.2004.13057.x</a></li>
+    <li>Wittmann, M. J., Gabriel, W., Harz, E.-M. et al. (2013). Can <i>Daphnia lumholtzi</i> invade European lakes? NeoBiota 16. <a href="https://doi.org/10.3897/neobiota.16.3615">doi:10.3897/neobiota.16.3615</a></li>
+  </ol>
+</section>
+
+<section id="notes">
+  <h2>Notes</h2>
+  <p>All information was extracted from the three papers and checked against the cited pages; page numbers are journal page numbers. Wording is
+    paraphrased, numbers are copied. Where my reading differs from the expert sheet's coding, both are shown. Method,
+    sources and the use of AI tools are described in the repository README.</p>
+</section>
+</main>
+
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

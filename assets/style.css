@@ -1,0 +1,74 @@
+/* Plain, print-like layout: one column of text, real tables, few colours. */
+html { font-size: 17px; }
+body { margin: 0; background: #fdfcf9; color: #222; font-family: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif; line-height: 1.6; }
+.page { max-width: 980px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { border-bottom: 1px solid #222; padding-bottom: .8rem; margin-bottom: 2rem; }
+.kicker { font-size: .8rem; letter-spacing: .04em; color: #666; margin: 0; }
+h1 { font-weight: normal; font-size: 2rem; margin: .2rem 0 .1rem; line-height: 1.2; }
+.byline { margin: 0 0 .9rem; color: #555; font-style: italic; }
+nav { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: .82rem; }
+nav a { color: #222; text-decoration: none; margin-right: 1.1rem; border-bottom: 1px dotted #999; }
+nav a:hover { border-bottom-style: solid; }
+h2 { font-weight: normal; font-size: 1.4rem; margin: 2.6rem 0 .6rem; border-bottom: 1px solid #ddd; padding-bottom: .2rem; }
+h3 { font-size: 1.05rem; margin: 1.6rem 0 .4rem; }
+p { margin: .6rem 0; max-width: 46rem; }
+a { color: #1d4f7a; }
+blockquote { margin: 1rem 0 1rem 1.5rem; padding-left: 1rem; border-left: 2px solid #999; font-style: italic; max-width: 40rem; }
+.two-col { display: flex; gap: 2.5rem; flex-wrap: wrap; margin: .5rem 0 1rem; }
+table { border-collapse: collapse; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: .82rem; line-height: 1.45; }
+caption { text-align: left; font-weight: bold; padding-bottom: .3rem; }
+table.plain td { padding: .15rem 1.2rem .15rem 0; border-bottom: 1px solid #eee; }
+td.num { text-align: right; color: #555; }
+.table-wrap { overflow-x: auto; margin: .8rem 0; }
+table.grid { width: 100%; border-top: 2px solid #222; border-bottom: 2px solid #222; }
+table.grid th, table.grid td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid #ddd; }
+table.grid thead th { border-bottom: 1px solid #222; font-weight: bold; }
+table.grid tbody th { width: 9.5rem; font-weight: normal; }
+table.grid tbody th small { color: #777; }
+.dim { font-weight: bold; }
+#matrix td { cursor: pointer; }
+#matrix td:hover { background: #f3efe4; }
+#matrix td.sel { background: #efe6cc; }
+#matrix td:focus { outline: 2px solid #1d4f7a; outline-offset: -2px; }
+.detail { border-left: 3px solid #b48a2c; padding: .2rem 0 .2rem 1rem; margin: 1rem 0; }
+.detail:empty { display: none; }
+.detail h3 { margin-top: .3rem; }
+.src-h { margin-bottom: .2rem; font-size: .9rem; color: #555; }
+ul.src { margin: 0; padding-left: 1.2rem; font-size: .92rem; }
+.pg { font-variant: small-caps; letter-spacing: .02em; }
+ol.studies li { margin-bottom: 1rem; }
+ol.studies p { margin: .2rem 0; }
+.ref { font-size: .88rem; color: #555; }
+.v { white-space: nowrap; }
+.v::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-right: .3em; vertical-align: .05em; }
+.v.supports::before { background: #3c7a4d; } .v.contradicts::before { background: #a8432f; } .v.neutral::before { background: #888; }
+.show-only { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: .8rem; margin-left: .4rem; white-space: nowrap; }
+.show-only a { color: #555; }
+.show-only a.on { color: #222; font-weight: bold; text-decoration: none; }
+figure { margin: 1rem 0; }
+figcaption { font-size: .88rem; color: #555; max-width: 46rem; margin-top: .4rem; }
+#flow svg { width: 100%; max-width: 760px; height: auto; display: block; }
+.colhead { font: italic 12px Georgia, serif; fill: #666; }
+.who { font: bold 12px -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #222; }
+.box { fill: #fff; stroke: #999; }
+.t { font: 12px -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #222; }
+.ln { stroke-width: 2; }
+.frow.supports .ln { stroke: #3c7a4d; } .frow.contradicts .ln { stroke: #a8432f; }
+.frow { outline: none; cursor: default; }
+.frow.hl .box { stroke: #222; stroke-width: 1.5; }
+#var-table tr.hl { background: #f3efe4; }
+.lab { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; padding: 0 .3em; border: 1px solid; }
+.lab.m { color: #8a6416; } .lab.s { color: #5b3f8f; }
+ol.diffs li { margin-bottom: .7rem; }
+ol.diffs p { margin: 0; }
+.who-small { color: #666; font-size: .88rem; }
+@media (max-width: 640px) { html { font-size: 16px; } h1 { font-size: 1.6rem; } table.grid { min-width: 600px; font-size: .85rem; } table.grid tbody th { width: 7rem; } .table-wrap::before { content: "Scroll sideways to see all columns →"; display: block; font: .8rem sans-serif; color: #888; margin-bottom: .3rem; } }
+table.preds th:first-child { width: 2.5rem; font-weight: bold; }
+table.preds td:last-child { font-style: italic; }
+.caveat { font-size: .92rem; color: #555; border-left: 3px solid #ccc; padding-left: .8rem; }
+ol.refs { font-size: .88rem; color: #444; }
+ol.refs li { margin-bottom: .35rem; }
+table.preds { table-layout: fixed; }
+table.preds th:first-child { width: 2.8rem; }
+table.preds th:nth-child(2) { width: 26%; } table.preds th:nth-child(5) { width: 17%; }
+table.preds td { overflow-wrap: break-word; }
