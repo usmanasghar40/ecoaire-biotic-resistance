@@ -1,6 +1,6 @@
 # Biotic resistance in freshwater: one hypothesis, three studies
 
-**Live application:** _GitHub Pages URL will be added here_
+**Live application:** https://usmanasghar40.github.io/ecoaire-biotic-resistance/
 
 An interactive comparison of how three freshwater studies interpret, operationalise and test the **biotic resistance hypothesis** (BR): *an ecosystem with high biodiversity is more resistant against non-native species than an ecosystem with lower biodiversity* (Hi Knowledge invasion biology hypothesis network).
 
@@ -27,7 +27,25 @@ Hypothesis source: Hi Knowledge, invasion biology hypothesis network, entry "Bio
 
 ## Screenshots
 
-_To be added._
+Opening view and the hypothesis:
+
+![Overview](screenshots/overview.png)
+
+H-O-C-E comparison (click any cell to see the pages, figures and tables it comes from):
+
+![H-O-C-E comparison](screenshots/comparison.png)
+
+From the idea to the variables:
+
+![Variables](screenshots/variables.png)
+
+Differences in measurement and in meaning:
+
+![Differences](screenshots/differences.png)
+
+A sharper version of the hypothesis:
+
+![Refined hypothesis](screenshots/hypothesis.png)
 
 ## Methodology (one page)
 
@@ -58,6 +76,7 @@ index.html          page structure
 assets/data.js      all extracted content, with page references
 assets/app.js       rendering and interactions (no framework, no build step)
 assets/style.css    layout and colours
+screenshots/        images used in this README
 ```
 
 The site is static and runs entirely in the browser. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
